@@ -3,29 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Post-its Fofinhos ULTRA PRO</title>
+  <title>Bloco de Estudos Fofinho</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <h1>🐾 Post-its de Bichinhos</h1>
+  <h1>📚 Meu Bloco de Estudos</h1>
 
-  <div class="input-area">
-    <input id="novaMensagem" type="text" placeholder="Digite sua frase fofinha..." />
-    <button onclick="adicionarMensagem()">Adicionar</button>
-    <button onclick="gerarFraseIA()">🤖 IA</button>
-    <button class="dark-btn" onclick="toggleDark()">🌙</button>
+  <div class="top-controls">
+    <input id="novaMateria" placeholder="Nova matéria...">
+    <button onclick="criarMateria()">+ Matéria</button>
+
+    <input id="busca" placeholder="🔎 Buscar..." oninput="criarPostits()">
+
+    <button onclick="toggleDark()">🌙</button>
   </div>
 </header>
+
+<section class="materias-bar">
+  <div id="listaMaterias"></div>
+</section>
+
+<section class="nova-anotacao">
+  <input id="novaMensagem" placeholder="Escreva sua anotação...">
+  <button onclick="adicionarMensagem()">Adicionar</button>
+</section>
 
 <main>
   <div id="mural" class="mural"></div>
 </main>
-
-<footer>
-  <p>Feito com 💖 por você</p>
-</footer>
 
 <script src="script.js"></script>
 </body>
